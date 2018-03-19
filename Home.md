@@ -14,9 +14,8 @@ git clone https://github.com/AutonomyLab/bebop_autonomy.git
 
 出現 usb0 
 
-`adb connect 192.168.43.1:9050`
-
-`adb shell mount -o remount,rw /`
+* `adb connect 192.168.43.1:9050`
+* `adb shell mount -o remount,rw /`
 
 `cd '/home/joseph/Documents/multiple_bebops-master-2' `
 
