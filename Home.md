@@ -7,16 +7,24 @@ git clone https://github.com/AutonomyLab/bebop_autonomy.git
 
 `rosdep install --from-paths src --ignore-src`
 
-Connecting the Parrot Bebop Drone to a Router (Multiple Bebop's)
-press the on/off button 4 times.
-ifconfig
+### Connecting the Parrot Bebop Drone to a Router (Multiple Bebop's)
+* press the on/off button 4 times.
+
+`ifconfig`
+
 出現 usb0 
-adb connect 192.168.43.1:9050
-adb shell mount -o remount,rw /
-cd '/home/joseph/Documents/multiple_bebops-master-2' 
+
+`adb connect 192.168.43.1:9050`
+
+`adb shell mount -o remount,rw /`
+
+`cd '/home/joseph/Documents/multiple_bebops-master-2' `
+
 參考 copy_files.sh
-adb push shortpress_3.sh /bin/onoffbutton/shortpress_3.sh
+
+`adb push shortpress_3.sh /bin/onoffbutton/shortpress_3.sh`
 
 
-adb shell
-exit
+`adb shell`
+
+`exit`
