@@ -4,6 +4,7 @@ cd catkin_ws/src/
 git clone https://github.com/AutonomyLab/bebop_autonomy.git
 
 `cd ..`
+
 `rosdep install --from-paths src --ignore-src`
 
 Connecting the Parrot Bebop Drone to a Router (Multiple Bebop's)
