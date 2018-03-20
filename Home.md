@@ -8,6 +8,7 @@ git clone https://github.com/AutonomyLab/bebop_autonomy.git
 `rosdep install --from-paths src --ignore-src`
 
 ### Connecting the Parrot Bebop Drone to a Router (Multiple Bebop's)
+參考https://github.com/tnaegeli/multiple_bebops
 * press the on/off button 4 times.
 
 `ifconfig`
