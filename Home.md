@@ -31,8 +31,8 @@ git clone https://github.com/AutonomyLab/bebop_autonomy.git
  
 * `. copy_files.sh`
 
-參考 copy_files.sh
-`adb push shortpress_3.sh /bin/onoffbutton/shortpress_3.sh`
+* 參考 copy_files.sh
+* `adb push shortpress_3.sh /bin/onoffbutton/shortpress_3.sh`
 
 `adb shell`
 
