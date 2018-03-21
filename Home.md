@@ -14,16 +14,16 @@ git clone https://github.com/AutonomyLab/bebop_autonomy.git
 `ifconfig`
 
 出現 usb0 
-
+* `sudo apt-get install android-tools-adb`
 * `adb connect 192.168.43.1:9050`
 * `adb shell mount -o remount,rw /`
-
-`cd '/home/joseph/Documents/multiple_bebops-master-2' `
+* quickinstall
+* `cd '/home/joseph/Documents/multiple_bebops-master-2' `
+修改 shortpress_3.sh 
+* `. copy_files.sh`
 
 參考 copy_files.sh
-
 `adb push shortpress_3.sh /bin/onoffbutton/shortpress_3.sh`
-
 
 `adb shell`
 
