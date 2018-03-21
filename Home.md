@@ -20,12 +20,14 @@ git clone https://github.com/AutonomyLab/bebop_autonomy.git
 * quickinstall
 * `cd '/home/joseph/Documents/multiple_bebops-master-2' `
 * 修改 shortpress_3.sh
+
 > Set the SSID, Password and IP
-> SSID=joseph_AP	# Change this to your SSID
 
-> PW=c31020401 		# Change this to the password of your wifi network
+> SSID=XXX_AP	# Change this to your SSID
 
-> IP=192.168.0.1 	# Change this to the desired Bebop IP	
+> PW=XXXXX 		# Change this to the password of your wifi network
+
+> IP=192.168.0.X 	# Change this to the desired Bebop IP	
  
 * `. copy_files.sh`
 
