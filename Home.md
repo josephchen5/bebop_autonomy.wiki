@@ -22,8 +22,11 @@ git clone https://github.com/AutonomyLab/bebop_autonomy.git
 * 修改 shortpress_3.sh
 > Set the SSID, Password and IP
 > SSID=joseph_AP	# Change this to your SSID
+
 > PW=c31020401 		# Change this to the password of your wifi network
-> IP=192.168.0.1 	# Change this to the desired Bebop IP	 
+
+> IP=192.168.0.1 	# Change this to the desired Bebop IP	
+ 
 * `. copy_files.sh`
 
 參考 copy_files.sh
