@@ -37,3 +37,6 @@ git clone https://github.com/AutonomyLab/bebop_autonomy.git
 `adb shell`
 
 `exit`
+
+* `roslaunch bebop_driver bebop_node.launch`
+* `roslaunch bebop_tools bebop_nodelet_iv.launch`
