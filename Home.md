@@ -38,7 +38,8 @@ git clone https://github.com/AutonomyLab/bebop_autonomy.git
 
 `exit`
 
-* `roslaunch bebop_driver bebop_node.launch`
+* `roslaunch bebop_driver bebop_node222.launch`
+* `roslaunch bebop_driver bebop_nodelet222.launch`
 * `roslaunch bebop_tools bebop_nodelet_iv.launch`
 * `roslaunch bebop_tools joy_teleop.launch`
 * `roslaunch bebop_tools joy_teleop_multiple.launch`
