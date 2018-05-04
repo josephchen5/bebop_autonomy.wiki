@@ -7,6 +7,9 @@ git clone https://github.com/AutonomyLab/bebop_autonomy.git
 
 `rosdep install --from-paths src --ignore-src`
 
+http://bebop-autonomy.readthedocs.io/en/latest/installation.html
+* `sudo apt-get install build-essential python-rosdep python-catkin-tools`
+
 ### Connecting the Parrot Bebop Drone to a Router (Multiple Bebop's)
 參考https://github.com/tnaegeli/multiple_bebops
 * press the on/off button 4 times.
