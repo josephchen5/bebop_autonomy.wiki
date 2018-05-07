@@ -52,7 +52,7 @@ http://bebop-autonomy.readthedocs.io/en/latest/installation.html
 1. turn on Bebop 2 by pressing power button, then open telnet port by press power button 4 times
 2. type telnet 192.168.42.1 and press enter
 3. type mount -o remount,rw / and  press enter
-4. type vi /bin/updater/dgwl.text and press enter
+4. type vi /bin/updater/dgwl.txt and press enter
 5. press "i" 
 6. scroll to the end of last line and press enter
 7. add two new lines with "4.0.5" and "4.0.6"
